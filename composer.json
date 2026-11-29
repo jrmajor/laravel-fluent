@@ -24,9 +24,9 @@
     ],
     "homepage": "https://github.com/jrmajor/laravel-fluent",
     "require": {
-        "php": "8.4 - 8.5",
+        "php": "8.4 - 8.6",
         "jrmajor/fluent": "^1.0",
-        "laravel/framework": "^13.0"
+        "laravel/framework": "^13.44"
     },
     "require-dev": {
         "jrmajor/cs": "^0.8.0",
