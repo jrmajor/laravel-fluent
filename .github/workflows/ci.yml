@@ -14,7 +14,7 @@ jobs:
     strategy:
       matrix:
         php: [lowest, latest]
-        laravel: ['12.*', '13.*']
+        laravel: ['13.*']
         dependencies: [lowest, highest]
 
     steps:
@@ -47,12 +47,6 @@ jobs:
     strategy:
       matrix:
         include:
-          - php: lowest
-            laravel: '12.*'
-            dependencies: lowest
-          - php: latest
-            laravel: '12.*'
-            dependencies: highest
           - php: lowest
             laravel: '13.*'
             dependencies: lowest
