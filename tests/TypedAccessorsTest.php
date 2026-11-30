@@ -23,7 +23,7 @@ final class TypedAccessorsTest extends TestCase
     public function testStringThrows(): void
     {
         $this->expectException(InvalidArgumentException::class);
-        $this->expectExceptionMessage('Translation value for key [fallbacks.in-current-locale-php-nested] must be a string, array given.');
+        $this->expectExceptionMessageIs('Translation value for key [fallbacks.in-current-locale-php-nested] must be a string, array given.');
 
         $this->translator->string('fallbacks.in-current-locale-php-nested');
     }
@@ -41,7 +41,7 @@ final class TypedAccessorsTest extends TestCase
     public function testArrayThrows(): void
     {
         $this->expectException(InvalidArgumentException::class);
-        $this->expectExceptionMessage('Translation value for key [fallbacks.in-current-locale-bundle] must be an array, string given.');
+        $this->expectExceptionMessageIs('Translation value for key [fallbacks.in-current-locale-bundle] must be an array, string given.');
 
         $this->translator->array('fallbacks.in-current-locale-bundle');
     }

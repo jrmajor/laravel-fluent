@@ -28,7 +28,7 @@ final class FunctionsTest extends TestCase
     public function testRegisterTwice(): void
     {
         $this->expectException(FunctionExistsException::class);
-        $this->expectExceptionMessage('Attempt to override an existing function: CONCAT().');
+        $this->expectExceptionMessageIs('Attempt to override an existing function: CONCAT().');
 
         $this->translator->addFunction('CONCAT', fn (string ...$args) => implode('', $args));
         $this->translator->addFunction('CONCAT', fn (string ...$args) => implode(', ', $args));
